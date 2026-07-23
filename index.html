@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despacho Jurídico | Abogados en Derecho Familiar, Civil, Mercantil, Penal y Laboral</title>
+    <meta name="description" content="Despacho jurídico especializado en asesoría y representación legal en materia familiar, civil, mercantil, penal, laboral y cobranza judicial y extrajudicial. Solicita tu consulta por WhatsApp.">
+    <meta name="keywords" content="despacho jurídico, abogados, asesoría legal, derecho familiar, derecho civil, derecho mercantil, derecho penal, derecho laboral, cobranza judicial, cobranza extrajudicial">
+    <meta name="author" content="Despacho Jurídico">
+    <meta property="og:title" content="Despacho Jurídico | Asesoría y Representación Legal">
+    <meta property="og:description" content="Resolvemos tu asunto legal en materia familiar, civil, mercantil, penal, laboral y cobranza. Consulta con un abogado hoy mismo.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0B1626">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="imagenes/logo.png" type="image/png">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" role="status" aria-label="Cargando">
+    <div class="loader-inner">
+        <img src="imagenes/logo.png" alt="Despacho Jurídico" class="loader-logo">
+        <div class="loader-spinner"></div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<header id="navbar">
+    <div class="nav-wrap">
+        <a href="#hero" class="nav-brand" aria-label="Inicio">
+            <img src="imagenes/logo.png" alt="Despacho Jurídico" class="nav-logo-img">
+            <span class="nav-logo-text">DESPACHO <em>JURÍDICO</em></span>
+        </a>
+        <nav class="nav-links" aria-label="Principal">
+            <a href="#colecciones">Áreas de Práctica</a>
+            <a href="#especialidades">Especialidades</a>
+            <a href="#proceso">Proceso</a>
+            <a href="#testimonios">Testimonios</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="https://wa.me/520000000000" target="_blank" rel="noopener" class="btn-nav-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                WhatsApp
+            </a>
+            <a href="https://wa.me/520000000000?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20legal" target="_blank" rel="noopener" class="btn-nav-primary">Agendar Consulta</a>
+        </div>
+        <button class="nav-burger" id="nav-burger" aria-label="Menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="nav-mobile" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <div class="nm-header">
+        <img src="imagenes/logo.png" alt="Despacho Jurídico" class="nm-logo">
+        <button id="nav-close" aria-label="Cerrar menú">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+    </div>
+    <nav class="nm-nav">
+        <a href="#colecciones" class="nm-link">
+            <span class="nm-num">01</span>
+            <span class="nm-text">Áreas de Práctica</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#especialidades" class="nm-link">
+            <span class="nm-num">02</span>
+            <span class="nm-text">Especialidades</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#proceso" class="nm-link">
+            <span class="nm-num">03</span>
+            <span class="nm-text">Proceso</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#testimonios" class="nm-link">
+            <span class="nm-num">04</span>
+            <span class="nm-text">Testimonios</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contacto" class="nm-link">
+            <span class="nm-num">05</span>
+            <span class="nm-text">Contacto</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+    </nav>
+    <div class="nm-footer">
+        <a href="https://wa.me/520000000000" target="_blank" rel="noopener" class="nm-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Escríbenos por WhatsApp
+        </a>
+    </div>
+</div>
+
+<main>
+
+<!-- ═══════ HERO ═══════ -->
+<section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-wrap">
+        <div class="hero-content">
+            <div class="h-anim" style="--d:.3s">
+                <span class="hero-badge"><span class="badge-dot"></span>Asesoría legal de confianza</span>
+            </div>
+            <h1 class="hero-title h-anim" style="--d:.55s">
+                Soluciones Legales<br>que <span class="hero-red">Protegen</span><br>tus Derechos.
+            </h1>
+            <p class="hero-sub h-anim" style="--d:.8s">
+                Te representamos con experiencia y compromiso en materia familiar, civil, mercantil, penal, laboral y cobranza judicial y extrajudicial. Tu caso, en manos expertas.
+            </p>
+            <div class="hero-ctas h-anim" style="--d:1.0s">
+                <a href="https://wa.me/520000000000?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20una%20consulta%20legal" target="_blank" rel="noopener" class="btn-primary">
+                    Solicitar Consulta
+                    <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </a>
+                <a href="https://wa.me/520000000000" target="_blank" rel="noopener" class="btn-secondary">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    Escríbenos por WhatsApp
+                </a>
+            </div>
+            <div class="hero-stats h-anim" style="--d:1.25s">
+                <div class="hs"><strong>10<span>+</span></strong><small>Años de Experiencia</small></div>
+                <div class="hs-sep"></div>
+                <div class="hs"><strong>500<span>+</span></strong><small>Casos Atendidos</small></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ MARQUEE ═══════ -->
+<div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+        <span>Derecho Familiar</span><span class="mdot"></span>
+        <span>Derecho Civil</span><span class="mdot"></span>
+        <span>Derecho Mercantil</span><span class="mdot"></span>
+        <span>Derecho Penal</span><span class="mdot"></span>
+        <span>Derecho Laboral</span><span class="mdot"></span>
+        <span>Cobranza Judicial y Extrajudicial</span><span class="mdot"></span>
+        <span>Asesoría Personalizada</span><span class="mdot"></span>
+        <span>Derecho Familiar</span><span class="mdot"></span>
+        <span>Derecho Civil</span><span class="mdot"></span>
+        <span>Derecho Mercantil</span><span class="mdot"></span>
+        <span>Derecho Penal</span><span class="mdot"></span>
+        <span>Derecho Laboral</span><span class="mdot"></span>
+        <span>Cobranza Judicial y Extrajudicial</span><span class="mdot"></span>
+        <span>Asesoría Personalizada</span><span class="mdot"></span>
+    </div>
+</div>
+
+<!-- ═══════ ESPECIALIDADES ═══════ -->
+<section id="especialidades" class="s-dark">
+    <div class="s-wrap">
+        <div class="s-head reveal">
+            <span class="s-label">Nuestra Especialidad</span>
+            <h2 class="s-title s-title-light">Asesoría Legal Integral<br>para Cada Etapa de tu Vida</h2>
+            <p class="s-sub s-sub-light">Combinamos experiencia jurídica y atención cercana para resolver tus asuntos legales con resultados reales.</p>
+        </div>
+        <div class="espec-grid">
+            <article class="espec-card reveal" style="--delay:.1s">
+                <span class="espec-num">01</span>
+                <div class="espec-icon">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M16 4v22M8 26h16M4 10h24M8 10L4 18a4 4 0 008 0zM24 10l-4 8a4 4 0 008 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <h3>Asesoría y Representación Legal</h3>
+                <p>Te acompañamos en materia familiar, civil, mercantil, penal y laboral con estrategias claras y honorarios transparentes. Defendemos tus intereses en cada instancia.</p>
+                <a href="#colecciones" class="espec-link">Ver áreas de práctica <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></a>
+            </article>
+            <article class="espec-card reveal" style="--delay:.25s">
+                <span class="espec-num">02</span>
+                <div class="espec-icon">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M9 4h10l6 6v18a2 2 0 01-2 2H9a2 2 0 01-2-2V6a2 2 0 012-2z" stroke-linejoin="round"/><path d="M19 4v6h6" stroke-linejoin="round"/><path d="M11 17h10M11 21h10M11 13h5" stroke-linecap="round"/></svg>
+                </div>
+                <h3>Cobranza Judicial y Extrajudicial</h3>
+                <p>Recuperamos lo que te corresponde. Gestionamos cobros mediante procedimientos judiciales y extrajudiciales, ágiles y efectivos.</p>
+                <a href="#proceso" class="espec-link">Conoce el proceso <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ COLECCIONES ═══════ -->
+<section id="colecciones" class="fixed-bg" style="--section-bg:url('https://images.unsplash.com/photo-1589391886645-d51941baf7fb?q=85&amp;w=2000&amp;auto=format&amp;fit=crop')">
+    <div class="s-wrap">
+        <div class="cols-header">
+            <div class="reveal">
+                <span class="s-label">Áreas de Práctica</span>
+                <h2 class="s-title">Especialistas en lo que<br>Necesitas Resolver</h2>
+            </div>
+            <a href="https://wa.me/520000000000?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20legal" target="_blank" rel="noopener" class="btn-outline-dark reveal">Agenda tu Consulta →</a>
+        </div>
+        <div class="cols-grid">
+
+            <!-- Derecho Familiar -->
+            <article class="col-card reveal" style="--delay:.05s">
+                <div class="col-img">
+                    <span class="col-tag">Familiar</span>
+                    <img src="https://images.unsplash.com/photo-1439920120577-eb3a83c16dd7?q=80&w=800&auto=format&fit=crop" alt="Asesoría en derecho familiar: divorcio, custodia y pensión alimenticia" loading="lazy">
+                </div>
+                <div class="col-info">
+                    <h3>Derecho Familiar</h3>
+                    <p>Divorcios, pensión alimenticia, custodia y guarda. Resolvemos con sensibilidad y firmeza legal.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/520000000000?text=Hola%2C%20quiero%20asesor%C3%ADa%20en%20Derecho%20Familiar" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Consultar esta área <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Derecho Civil -->
+            <article class="col-card reveal" style="--delay:.15s">
+                <div class="col-img">
+                    <span class="col-tag">Civil</span>
+                    <img src="https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?q=80&w=800&auto=format&fit=crop" alt="Asesoría en derecho civil: contratos, arrendamientos y propiedad" loading="lazy">
+                </div>
+                <div class="col-info">
+                    <h3>Derecho Civil</h3>
+                    <p>Contratos, arrendamientos, propiedad y responsabilidad civil. Protegemos tu patrimonio y tus acuerdos.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/520000000000?text=Hola%2C%20quiero%20asesor%C3%ADa%20en%20Derecho%20Civil" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Consultar esta área <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Derecho Mercantil -->
+            <article class="col-card reveal" style="--delay:.25s">
+                <div class="col-img">
+                    <span class="col-tag">Mercantil</span>
+                    <img src="https://images.unsplash.com/photo-1758518730384-be3d205838e8?q=80&w=800&auto=format&fit=crop" alt="Asesoría en derecho mercantil: constitución de empresas y contratos comerciales" loading="lazy">
+                </div>
+                <div class="col-info">
+                    <h3>Derecho Mercantil</h3>
+                    <p>Constitución de empresas, contratos comerciales y conflictos societarios resueltos con visión estratégica.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/520000000000?text=Hola%2C%20quiero%20asesor%C3%ADa%20en%20Derecho%20Mercantil" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Consultar esta área <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Derecho Penal -->
+            <article class="col-card reveal" style="--delay:.10s">
+                <div class="col-img">
+                    <span class="col-tag">Penal</span>
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?q=80&w=800&auto=format&fit=crop" alt="Defensa en derecho penal desde la primera diligencia" loading="lazy">
+                </div>
+                <div class="col-info">
+                    <h3>Derecho Penal</h3>
+                    <p>Defensa penal oportuna y contundente. Te representamos desde la primera diligencia hasta la resolución del caso.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/520000000000?text=Hola%2C%20quiero%20asesor%C3%ADa%20en%20Derecho%20Penal" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Consultar esta área <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Derecho Laboral -->
+            <article class="col-card reveal" style="--delay:.20s">
+                <div class="col-img">
+                    <span class="col-tag">Laboral</span>
+                    <img src="https://images.unsplash.com/photo-1758873271687-ec6b5bc28fe8?q=80&w=800&auto=format&fit=crop" alt="Asesoría en derecho laboral: despidos, prestaciones y conflictos laborales" loading="lazy">
+                </div>
+                <div class="col-info">
+                    <h3>Derecho Laboral</h3>
+                    <p>Despidos injustificados, prestaciones y conflictos laborales. Hacemos valer tus derechos como trabajador o empleador.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/520000000000?text=Hola%2C%20quiero%20asesor%C3%ADa%20en%20Derecho%20Laboral" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Consultar esta área <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Cobranza Judicial y Extrajudicial -->
+            <article class="col-card reveal" style="--delay:.30s">
+                <div class="col-img">
+                    <span class="col-tag">Cobranza</span>
+                    <img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?q=80&w=800&auto=format&fit=crop" alt="Cobranza judicial y extrajudicial de cartera vencida" loading="lazy">
+                </div>
+                <div class="col-info">
+                    <h3>Cobranza Judicial y Extrajudicial</h3>
+                    <p>Estrategias de recuperación de cartera vencida, dentro y fuera de juicio, con seguimiento puntual.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/520000000000?text=Hola%2C%20quiero%20asesor%C3%ADa%20en%20Cobranza%20Judicial%20y%20Extrajudicial" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Consultar esta área <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ PROCESO ═══════ -->
+<section id="proceso" class="s-white">
+    <div class="s-wrap">
+        <div class="s-head s-head-center reveal">
+            <span class="s-label s-label-center">Así Trabajamos</span>
+            <h2 class="s-title">Tu Asunto Legal en<br>Cuatro Pasos</h2>
+            <p class="s-sub s-sub-center">Sin complicaciones ni tecnicismos. Resolver tu situación legal empieza con una conversación.</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-step reveal" style="--delay:.05s">
+                <div class="step-num"><span>01</span></div>
+                <h3>Cuéntanos tu Caso</h3>
+                <p>Agenda una consulta y platícanos tu situación con total confidencialidad.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.15s">
+                <div class="step-num"><span>02</span></div>
+                <h3>Evaluación Legal sin Costo</h3>
+                <p>Analizamos tu caso a fondo y te damos un diagnóstico claro de tus opciones.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.25s">
+                <div class="step-num"><span>03</span></div>
+                <h3>Diseñamos tu Estrategia</h3>
+                <p>Definimos el camino legal más conveniente para proteger tus intereses.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.35s">
+                <div class="step-num step-num-red"><span>04</span></div>
+                <h3>Te Representamos</h3>
+                <p>Te acompañamos en cada etapa del proceso hasta resolver tu asunto.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ RESPUESTA INMEDIATA · FONDO FIJO ═══════ -->
+<section id="respuesta-inmediata" class="fixed-bg" style="--section-bg:url('https://images.unsplash.com/photo-1750365434641-03525c0a0f70?q=85&amp;w=2000&amp;auto=format&amp;fit=crop');--mobile-bg-position:62% center">
+    <div class="s-wrap image-story">
+        <div class="image-story-copy reveal reveal-left">
+            <span class="s-label">Atención Oportuna</span>
+            <h2 class="s-title">Respuesta Legal Cuando Cada Minuto Cuenta</h2>
+            <p class="s-sub">Una decisión tomada a tiempo puede cambiar el rumbo de tu asunto. Escuchamos tu situación, identificamos riesgos y te orientamos con pasos concretos desde el primer contacto.</p>
+            <div class="image-story-actions">
+                <a href="https://wa.me/520000000000?text=Hola%2C%20necesito%20orientaci%C3%B3n%20legal%20urgente" target="_blank" rel="noopener" class="btn-primary">Solicitar orientación</a>
+                <a href="#contacto" class="btn-secondary">Contarnos tu caso</a>
+            </div>
+        </div>
+        <div class="story-panel reveal reveal-right" style="--delay:.16s">
+            <article class="story-point">
+                <span class="story-number">01</span>
+                <div><h3>Escucha inmediata</h3><p>Recibimos los datos esenciales y detectamos qué requiere atención prioritaria.</p></div>
+            </article>
+            <article class="story-point">
+                <span class="story-number">02</span>
+                <div><h3>Ruta de acción clara</h3><p>Te explicamos opciones, tiempos y documentos necesarios sin tecnicismos.</p></div>
+            </article>
+            <article class="story-point">
+                <span class="story-number">03</span>
+                <div><h3>Confidencialidad total</h3><p>Tu información se maneja con absoluta reserva desde la primera conversación.</p></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ BENEFICIOS ═══════ -->
+<section id="beneficios" class="s-gray">
+    <div class="s-wrap">
+        <div class="s-head reveal">
+            <span class="s-label">¿Por Qué Elegirnos?</span>
+            <h2 class="s-title">Compromiso y<br>Resultados Reales</h2>
+        </div>
+        <div class="benefits-grid">
+            <div class="ben-card reveal" style="--delay:.05s"><div class="ben-icon">⚖️</div><h3>Experiencia Comprobada</h3><p>Años de trayectoria resolviendo casos familiares, civiles, mercantiles, penales y laborales.</p></div>
+            <div class="ben-card reveal" style="--delay:.12s"><div class="ben-icon">🔒</div><h3>Confidencialidad Absoluta</h3><p>Tu información y tu caso están protegidos en todo momento bajo estricta reserva profesional.</p></div>
+            <div class="ben-card reveal" style="--delay:.19s"><div class="ben-icon">💬</div><h3>Comunicación Clara</h3><p>Te explicamos cada paso del proceso en un lenguaje que puedas entender, sin tecnicismos innecesarios.</p></div>
+            <div class="ben-card reveal" style="--delay:.26s"><div class="ben-icon">💰</div><h3>Honorarios Transparentes</h3><p>Conoces el costo de tu caso desde el inicio, sin sorpresas ni cobros ocultos.</p></div>
+            <div class="ben-card reveal" style="--delay:.33s"><div class="ben-icon">⚡</div><h3>Respuesta Ágil</h3><p>Atendemos tu consulta a la brevedad, porque sabemos que tu tiempo y tranquilidad importan.</p></div>
+            <div class="ben-card reveal" style="--delay:.40s"><div class="ben-icon">🎯</div><h3>Atención Personalizada</h3><p>Cada caso es único. Diseñamos la estrategia legal a la medida de tu situación.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ ESTRATEGIA EMPRESARIAL · FONDO FIJO ═══════ -->
+<section id="estrategia-empresarial" class="fixed-bg" style="--section-bg:url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=85&amp;w=2000&amp;auto=format&amp;fit=crop');--mobile-bg-position:58% center">
+    <div class="s-wrap image-story">
+        <div class="image-story-copy reveal reveal-left">
+            <span class="s-label">Empresas y Emprendedores</span>
+            <h2 class="s-title">Decisiones Comerciales con Respaldo Jurídico</h2>
+            <p class="s-sub">Prevenimos conflictos antes de que afecten tu operación. Revisamos contratos, relaciones societarias, adeudos y obligaciones laborales con una visión legal y de negocio.</p>
+        </div>
+        <div class="story-panel reveal reveal-right" style="--delay:.16s">
+            <article class="story-point">
+                <span class="story-number">A</span>
+                <div><h3>Contratos sólidos</h3><p>Redacción y revisión de acuerdos comerciales claros, equilibrados y ejecutables.</p></div>
+            </article>
+            <article class="story-point">
+                <span class="story-number">B</span>
+                <div><h3>Prevención de contingencias</h3><p>Detectamos riesgos legales antes de que se conviertan en pérdidas o litigios.</p></div>
+            </article>
+            <article class="story-point">
+                <span class="story-number">C</span>
+                <div><h3>Cobranza estratégica</h3><p>Diseñamos rutas de recuperación que protegen flujo, tiempo y relaciones comerciales.</p></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ ESTADÍSTICAS ═══════ -->
+<section id="estadisticas" class="s-red">
+    <div class="s-wrap">
+        <div class="stats-grid">
+            <div class="stat-item reveal" style="--delay:.05s">
+                <div class="stat-val"><strong class="counter" data-target="10">0</strong><span>+</span></div>
+                <p>Años de experiencia</p>
+            </div>
+            <div class="stat-item reveal" style="--delay:.25s">
+                <div class="stat-val"><strong class="counter" data-target="500">0</strong><span>+</span></div>
+                <p>Casos atendidos</p>
+            </div>
+            <div class="stat-item reveal" style="--delay:.35s">
+                <div class="stat-val"><strong class="counter" data-target="100">0</strong><span>%</span></div>
+                <p>Confidencialidad garantizada</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ ACOMPAÑAMIENTO · FONDO FIJO ═══════ -->
+<section id="acompanamiento" class="fixed-bg" style="--section-bg:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=85&amp;w=2000&amp;auto=format&amp;fit=crop');--mobile-bg-position:54% center">
+    <div class="s-wrap image-story">
+        <div class="image-story-copy reveal reveal-left">
+            <span class="s-label">Acompañamiento Cercano</span>
+            <h2 class="s-title">Nunca Estás Solo Frente a un Proceso Legal</h2>
+            <p class="s-sub">Sabemos que un conflicto jurídico también genera incertidumbre personal. Por eso mantenemos comunicación constante, explicamos cada avance y preparamos contigo cada decisión importante.</p>
+            <div class="image-story-actions">
+                <a href="#testimonios" class="btn-secondary">Conocer experiencias</a>
+            </div>
+        </div>
+        <div class="story-panel reveal reveal-right" style="--delay:.16s">
+            <article class="story-point">
+                <span class="story-number">24h</span>
+                <div><h3>Seguimiento puntual</h3><p>Te informamos los movimientos relevantes y las próximas etapas de tu asunto.</p></div>
+            </article>
+            <article class="story-point">
+                <span class="story-number">1:1</span>
+                <div><h3>Atención personalizada</h3><p>Tu estrategia responde a tus necesidades, prioridades y circunstancias reales.</p></div>
+            </article>
+            <article class="story-point">
+                <span class="story-number">100</span>
+                <div><h3>Lenguaje claro</h3><p>Comprendes tus alternativas antes de autorizar cualquier paso del proceso.</p></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ TESTIMONIOS ═══════ -->
+<section id="testimonios" class="s-white">
+    <div class="s-wrap">
+        <div class="s-head s-head-center reveal">
+            <span class="s-label s-label-center">Lo Que Dicen</span>
+            <h2 class="s-title">Clientes que ya<br>Resolvieron su Caso</h2>
+        </div>
+        <div class="testi-grid">
+            <article class="testi-card reveal" style="--delay:.05s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Me sentí acompañada en todo momento durante mi proceso de divorcio. Explicaron cada paso y lograron un acuerdo justo para mis hijos."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#C9971E">M</div>
+                    <div><strong>M. R.</strong><span>Derecho Familiar</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.12s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Resolvieron un conflicto de arrendamiento que llevaba meses estancado. Profesionales, claros y siempre disponibles."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#0B1626">J</div>
+                    <div><strong>J. A.</strong><span>Derecho Civil</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.19s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Nos ayudaron a constituir la empresa y a resolver un conflicto societario con una estrategia sólida y resultados concretos."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#7A5D14">L</div>
+                    <div><strong>L. C.</strong><span>Derecho Mercantil</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.26s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Su defensa fue oportuna y contundente. Estuvieron presentes desde el primer momento y eso marcó la diferencia."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#3B5170">R</div>
+                    <div><strong>R. P.</strong><span>Derecho Penal</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.33s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Me asesoraron tras un despido injustificado y logramos una compensación justa. Muy recomendables."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#B08D3E">S</div>
+                    <div><strong>S. T.</strong><span>Derecho Laboral</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.40s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Recuperamos una cartera vencida que dábamos por perdida. Seguimiento puntual y resultados reales."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#1B2C4A">D</div>
+                    <div><strong>D. M.</strong><span>Cobranza Judicial y Extrajudicial</span></div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ COBERTURA · FONDO FIJO ═══════ -->
+<section id="cobertura" class="fixed-bg" style="--section-bg:url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=85&amp;w=2000&amp;auto=format&amp;fit=crop');--mobile-bg-position:66% center">
+    <div class="s-wrap">
+        <div class="s-head reveal">
+            <span class="s-label">Soluciones para Cada Escenario</span>
+            <h2 class="s-title">Defensa, Prevención y Negociación<br>en un Solo Despacho</h2>
+            <p class="s-sub">Analizamos tu caso desde todos los ángulos para elegir la vía que mejor proteja tus derechos, tu patrimonio y tu tranquilidad.</p>
+        </div>
+        <div class="coverage-strip">
+            <article class="coverage-item reveal" style="--delay:.05s"><span>01</span><h3>Consulta preventiva</h3><p>Resuelve dudas antes de firmar, pagar o tomar una decisión.</p></article>
+            <article class="coverage-item reveal" style="--delay:.12s"><span>02</span><h3>Negociación</h3><p>Buscamos acuerdos viables que reduzcan tiempo, costo y desgaste.</p></article>
+            <article class="coverage-item reveal" style="--delay:.19s"><span>03</span><h3>Representación</h3><p>Defendemos tus intereses ante autoridades, juzgados y contrapartes.</p></article>
+            <article class="coverage-item reveal" style="--delay:.26s"><span>04</span><h3>Seguimiento</h3><p>Mantenemos una comunicación clara hasta concluir cada etapa.</p></article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ PREGUNTAS FRECUENTES ═══════ -->
+<section id="preguntas" class="s-gray">
+    <div class="s-wrap faq-grid">
+        <div class="reveal reveal-left">
+            <span class="s-label">Antes de tu Consulta</span>
+            <h2 class="s-title">Preguntas Frecuentes</h2>
+            <p class="s-sub">Estas respuestas te ayudarán a dar el primer paso con mayor claridad. Para una valoración precisa necesitamos conocer los detalles de tu caso.</p>
+        </div>
+        <div class="faq-list reveal reveal-right" style="--delay:.14s">
+            <details class="faq-item" open>
+                <summary>¿Qué información debo compartir en la primera consulta?</summary>
+                <p>Una explicación breve de lo sucedido, las fechas principales y cualquier documento, mensaje o notificación relacionada. Después te indicaremos qué más necesitamos.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Pueden revisar mi caso antes de iniciar un juicio?</summary>
+                <p>Sí. Primero evaluamos alternativas preventivas, negociación y medios de solución. Litigar es una ruta posible, no necesariamente la primera.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Cómo se determinan los honorarios?</summary>
+                <p>Dependen de la materia, complejidad, urgencia y etapas requeridas. Antes de comenzar recibirás una explicación clara del alcance y los costos.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Mi información se mantiene confidencial?</summary>
+                <p>Sí. Toda la información que compartes se trata bajo estricta reserva profesional desde el primer contacto.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CTA ═══════ -->
+<section id="cta" class="s-dark fixed-bg" style="--section-bg:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=85&amp;w=2000&amp;auto=format&amp;fit=crop')">
+    <div class="s-wrap">
+        <div class="cta-inner reveal">
+            <span class="s-label s-label-white">¿Listo para Resolver tu Caso?</span>
+            <h2 class="s-title s-title-light">Tu Tranquilidad Legal Está<br>a un Mensaje de Distancia</h2>
+            <p class="s-sub s-sub-light">Contáctanos y recibe una orientación inicial clara y sin compromiso. Estamos para ayudarte a resolver tu situación.</p>
+            <div class="cta-btns">
+                <a href="https://wa.me/520000000000?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20legal" target="_blank" rel="noopener" class="btn-wa-big">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    Chatear por WhatsApp
+                </a>
+                <a href="#colecciones" class="btn-cat-ghost">Ver Áreas de Práctica →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CONTACTO ═══════ -->
+<section id="contacto" class="s-gray">
+    <div class="s-wrap">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <span class="s-label">Contáctanos</span>
+                <h2 class="s-title">¿Tienes Alguna<br>Pregunta Legal?</h2>
+                <p class="s-sub">Nuestro equipo está listo para orientarte. Escríbenos y te respondemos a la brevedad.</p>
+                <div class="contact-items">
+                    <div class="contact-item"><div class="ci-icon">📱</div><div><strong>WhatsApp</strong><span>+52 000 000 0000</span></div></div>
+                    <div class="contact-item"><div class="ci-icon">📍</div><div><strong>Ubicación</strong><span>Ciudad, Estado — Consultorio Jurídico</span></div></div>
+                    <div class="contact-item"><div class="ci-icon">🕐</div><div><strong>Horario</strong><span>Lun–Vie · 9:00am–2:00pm y 4:00pm–7:00pm<br>Sáb · 9:00am–1:00pm</span></div></div>
+                </div>
+            </div>
+            <div class="contact-form-wrap reveal" style="--delay:.2s">
+                <div class="contact-form">
+                    <h3>Solicita tu Consulta</h3>
+                    <p>Llena el formulario y te contactamos en minutos.</p>
+                    <form id="wa-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre completo</label>
+                                <input type="text" id="name" required placeholder="Ej. Nombre Apellido" autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono (opcional)</label>
+                                <input type="tel" id="phone" placeholder="Ej. 000 000 0000" autocomplete="tel">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">¿En qué área necesitas asesoría?</label>
+                            <select id="interest" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="Derecho Familiar">Derecho Familiar</option>
+                                <option value="Derecho Civil">Derecho Civil</option>
+                                <option value="Derecho Mercantil">Derecho Mercantil</option>
+                                <option value="Derecho Penal">Derecho Penal</option>
+                                <option value="Derecho Laboral">Derecho Laboral</option>
+                                <option value="Cobranza Judicial y Extrajudicial">Cobranza Judicial y Extrajudicial</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Cuéntanos más (opcional)</label>
+                            <textarea id="message" placeholder="Ej. Cuéntanos brevemente tu situación..." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn-form-submit">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            Enviar Consulta por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="footer">
+    <div class="footer-wrap">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="imagenes/logo.png" alt="Despacho Jurídico" class="footer-logo-img">
+                <p>Despacho jurídico especializado en asesoría y representación legal en materia familiar, civil, mercantil, penal, laboral y cobranza judicial y extrajudicial.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Áreas de Práctica</h4>
+                <ul>
+                    <li><a href="#colecciones">Derecho Familiar</a></li>
+                    <li><a href="#colecciones">Derecho Civil</a></li>
+                    <li><a href="#colecciones">Derecho Mercantil</a></li>
+                    <li><a href="#colecciones">Ver Todas las Áreas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Despacho</h4>
+                <ul>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#beneficios">¿Por qué Elegirnos?</a></li>
+                    <li><a href="#proceso">Proceso</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="https://wa.me/520000000000" target="_blank" rel="noopener">WhatsApp Directo</a></li>
+                    <li><a href="https://wa.me/520000000000?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20legal" target="_blank" rel="noopener">Agendar Consulta</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Despacho Jurídico · Todos los derechos reservados.</p>
+            <p>Ciudad, Estado · México</p>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/520000000000" target="_blank" rel="noopener" class="wa-float" aria-label="Contactar por WhatsApp">
+    <span class="wa-tip">¡Agenda tu consulta!</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
